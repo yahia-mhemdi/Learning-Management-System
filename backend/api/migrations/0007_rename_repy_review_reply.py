@@ -1,0 +1,16 @@
+from django.db import migrations
+
+
+class Migration(migrations.Migration):
+
+    dependencies = [
+        ("api", "0006_alter_notification_type_alter_variantitem_file"),
+    ]
+
+    operations = [
+        migrations.RenameField(
+            model_name="review",
+            old_name="repy",
+            new_name="reply",
+        ),
+    ]
